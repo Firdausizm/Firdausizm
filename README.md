@@ -34,7 +34,7 @@
 <h2 align="center">Language and tools</h2>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows,ubuntu,powershell,git,docker,figma,mongodb,postgres,r,python,html,css,js,php,cpp,cs,md&perline=10" />
+    <img src="https://skillicons.dev/icons?i=windows,ubuntu,powershell,gcp,git,docker,figma,mongodb,postgres,r,python,html,css,js,php,cpp,cs,md&perline=10" />
   </a>
 </p>
 
